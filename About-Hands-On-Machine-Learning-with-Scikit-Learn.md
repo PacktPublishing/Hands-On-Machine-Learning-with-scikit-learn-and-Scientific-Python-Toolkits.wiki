@@ -1,5 +1,7 @@
 # About the Book
 
+> Hands-On Machine Learning with scikit-learn and Scientific Python Toolkits: A practical guide to implementing supervised and unsupervised machine learning algorithms in Python Paperback
+
 Machine learning is applied everywhere, from business to research and academia, while Scikit-Learn is a versatile library that is popular among machine learning practitioners. This book serves as a practical guide for anyone looking to provide hands-on machine learning solutions with Scikit-Learn and Python toolkits.
 
 **The book has 13 chapters, covering the different aspects of machine learning, such as supervised learning, unsupervised learning, anomaly detection, recommendation systems.**
