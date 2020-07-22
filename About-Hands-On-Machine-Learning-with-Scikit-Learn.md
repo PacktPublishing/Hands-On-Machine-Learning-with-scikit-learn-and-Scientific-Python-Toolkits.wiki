@@ -13,7 +13,9 @@ By the end of this machine learning book, you’ll have learnt how to take a dat
 This book goes beyond Scikit-Learn, and introduces you to complementary libraries such as NumPy, Pandas, SpaCy, imbalanced-learn, and Scikit-Surprise. The theoretical knowledge in this book should also prepare you to use libraries not mentioned here such as Tensor Flow and Pytorch.
 
 # Getting the Book
-To get and write reviews for Hands-On Machine Learning with Scikit-Learn and Scientific Python Toolkits, follow the following links:
+
+To get the book and write your reviews please follow the links below:
+
 - [Packt Page](https://www.packtpub.com/eu/data/hands-on-machine-learning-with-scikit-learn)
 - [GoodReads Page](https://www.goodreads.com/book/show/54539914-hands-on-machine-learning-with-scikit-learn-and-scientific-python-toolki)
 - [Amazon US](https://www.amazon.com/gp/product/1838826041/)
